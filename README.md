@@ -26,6 +26,7 @@ ${\color{#ce690a} \space my \space fandoms:}$
 ${\color{#e3332c} \space smg4 \space (puzzles' \space 'n \space wpnz's \space stories, \space i \space mean),}$ 
 
 ${\color{#e3332c}\space pafl, \space zato: \space i \space love \space the \space world \space and \space everything \space in \space it,}$
+${\color{#ffffff} \space (I \space LOVE \space FERRY \space SM!!)}$
 
 ${\color{#e3332c}\space studio \space ghibli \space (spirited \space away, \space kiki's \space delivery \space service, \space the \space cat \space returns, \space howl's \space moving \space castle, \space ponyo)}$
 
