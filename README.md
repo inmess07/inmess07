@@ -11,7 +11,7 @@
 
 ${\color{#e3332c} hey,}$
 
-${\color{#00da91} i'm \space inmess}$
+${\color{#ffffff} i'm \space inmess}$
 
 ${\color{#e3332c} \space that \space nervous \space coward \space who \space loves \space drawing, \space messing \space with}$
 ${\color{#e3332c} \space polymer \space clay \space 'n \space listening \space to \space uneasy \space or \space calm \space ambients \space <3}$
@@ -22,7 +22,7 @@ ${\color{#e3332c} \space 19 \space yo}$
 
 
 
-${\color{#00da91} \space my \space fandoms:}$ 
+${\color{#ffffff} \space my \space fandoms:}$ 
 ${\color{#e3332c} \space smg4 \space (puzzles' \space 'n \space wpnz's \space stories, \space i \space mean),}$ 
 
 ${\color{#e3332c}\space pafl, \space zato: \space i \space love \space the \space world \space and \space everything \space in \space it,}$
