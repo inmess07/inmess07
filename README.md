@@ -42,7 +42,7 @@ ${\color{#a91284} \space and \space milk \space ouside \space a \space bag \spac
 ---
 
 ${\color{#92aba5} \space i'm \space an \space introvert \space with \space a \space poor \space social \space skills,}$
-${\color{#92aba5} \space so \space somitimes \space i \space can \space answer \space slowly}$
+${\color{#92aba5} \space so \space sometimes \space i \space can \space answer \space slowly}$
 
 ${\color{#92aba5} \space or \space with \space some \space sort \space of \space nonsense \space cuz \space i'm \space overthinking \space in \space the \space process}$
 ${\color{#92aba5} \space i'm \space very \space sorry \space for \space that \space（;´ - `;）}$
