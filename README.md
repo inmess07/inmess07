@@ -13,9 +13,13 @@ ${\color{#e3332c} hey,}$
 
 ${\color{#e3332c} i'm \space inmess}$
 
+
+
 ${\color{#e3332c} \space 19 \space yo}$
 
-${\color{#e3332c} \space i \space really \space like: \space smg4 \space (puzzles' \space 'n \space wpnz's \space stories, \space i \space mean),}$ 
+
+
+${\color{#e3332c} \space my \space fandoms: \space smg4 \space (puzzles' \space 'n \space wpnz's \space stories, \space i \space mean),}$ 
 
 ${\color{#e3332c}\space pafl, \space zato: \space i \space love \space the \space world \space and \space everything \space in \space it,}$
 
