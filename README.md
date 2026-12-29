@@ -13,6 +13,9 @@ ${\color{#e3332c} hey,}$
 
 ${\color{#e3332c} i'm \space inmess}$
 
+${\color{#e3332c} \space that \space nervous \space coward \space who \space loves \space drawing, \space messing \space with}$
+${\color{#e3332c} \space polymer \space clay \space 'n \space listening \space to \space uneasy \space or \space calm \space ambients \space <3}$
+
 
 
 ${\color{#e3332c} \space 19 \space yo}$
