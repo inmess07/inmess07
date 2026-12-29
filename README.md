@@ -30,9 +30,9 @@ ${\color{#e3332c}\space pafl, \space zato: \space i \space love \space the \spac
 
 ${\color{#e3332c}\space studio \space ghibli \space (spirited \space away, \space kiki's \space delivery \space service, \space the \space cat \space returns, \space howl's \space moving \space castle, \space ponyo),}$
 
-${\color{#801465} \space milk \space inside \space a \space bag \space of \space milk \space inside \space a \space bag \space of \space milk}$
+${\color{#a91284} \space milk \space inside \space a \space bag \space of \space milk \space inside \space a \space bag \space of \space milk}$
 
-${\color{#801465} \space and \space milk \space ouside \space a \space bag \space of \space milk \space outside \space a \space bag \space of \space milk}$
+${\color{#a91284} \space and \space milk \space ouside \space a \space bag \space of \space milk \space outside \space a \space bag \space of \space milk}$
 
 ---
 
