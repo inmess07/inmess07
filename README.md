@@ -9,10 +9,9 @@
 ---
 
 
-<p align="left">
-  <a href="https://pin.it/1b9xkdIqZ">
-    <img src="https://github.com/inmess07/inmess07/blob/589ee6fcfb3023dfbb7c800ccc007e4df99b0730/Untitled281_20260831133034.png" width="50" height=50>
-  </a>
-
+${\color{#e3332c} /space hey,}$
+${\color{#e3332c} /space i'm /space inmess}$
+${\color{#e3332c} /space 19 /space yo}$
+${\color{#e3332c} /space i /space really /space like: /space smg4 /space (puzzles' /space 'n /space wpnz's /space stories, /space i /space mean), /space pafl, /space zato: /space i /space love /space the /space world /space and /space everything /space in /space it, /space studio /space ghibli /space (spirited /space away, /space kiki's /space delivery /space service, /space the /space cat /space returns, /space howl's /space moving /space castle, /space ponyo)}$
 
 
