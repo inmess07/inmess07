@@ -9,12 +9,16 @@
 ---
 
 
-${\color{#e3332c} /space hey,}$
+${\color{#e3332c} hey,}$
 
-${\color{#e3332c} /space i'm /space inmess}$
+${\color{#e3332c} i'm \space inmess}$
 
-${\color{#e3332c} /space 19 /space yo}$
+${\color{#e3332c} \space 19 \space yo}$
 
-${\color{#e3332c} /space i /space really /space like: /space smg4 /space (puzzles' /space 'n /space wpnz's /space stories, /space i /space mean), /space pafl, /space zato: /space i /space love /space the /space world /space and /space everything /space in /space it, /space studio /space ghibli /space (spirited /space away, /space kiki's /space delivery /space service, /space the /space cat /space returns, /space howl's /space moving /space castle, /space ponyo)}$
+${\color{#e3332c} \space i \space really \space like: \space smg4 \space (puzzles' \space 'n \space wpnz's \space stories, \space i \space mean), 
+
+\space pafl, \space zato: \space i \space love \space the \space world \space and \space everything \space in \space it, 
+
+\space studio \space ghibli \space (spirited \space away, \space kiki's \space delivery \space service, \space the \space cat \space returns, \space howl's \space moving \space castle, \space ponyo)}$
 
 
