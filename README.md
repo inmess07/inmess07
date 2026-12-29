@@ -11,7 +11,8 @@
 
 ${\color{#92aba5} hey,}$
 
-${\color{#e3332c} i'm \space inmess}$
+${\color{#e3332c} i'm \space inmess}$ 
+${\color{#e3332c} 𓁹 𓁹}$
 
 ${\color{#92aba5} \space that \space nervous \space coward \space who \space loves \space drawing, \space messing \space with}$
 ${\color{#92aba5} \space polymer \space clay \space 'n \space listening \space to \space uneasy \space or \space calm \space ambients \space <3}$
