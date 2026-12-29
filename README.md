@@ -38,3 +38,14 @@ ${\color{#a91284} \space and \space milk \space ouside \space a \space bag \spac
 ---
 
 [my pinterest desk](https://pin.it/1z7Zdvb06)
+
+---
+
+</div>
+
+${\color{#92aba5} \space i \space guess \space i \space don't \space mind \space making \space new \space friends/acquaintances,}$ 
+
+${\color{#92aba5} \space but \space you \space probably}$ 
+${\color{#e3332c} \space SHOULD \space TELL \space ME}$
+${\color{#92aba5} \space if \space you're \space not \space gonna \space chat \space with \space me \space futher.}$
+${\color{#e3332c} \space right \space away.}$
