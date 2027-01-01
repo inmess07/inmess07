@@ -19,7 +19,7 @@ ${\color{#92aba5} \space polymer \space clay \space 'n \space listening \space t
 
 
 
-${\color{#92aba5} \space 19 \space yo}$
+${\color{#92aba5} \space i'm \space 19 \space yo}$
 
 
 
