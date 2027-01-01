@@ -39,6 +39,8 @@ ${\color{#a91284} \space and \space milk \space ouside \space a \space bag \spac
 
 [my pinterest desk](https://pin.it/1z7Zdvb06)
 
+[my playlist on yt lmao (ㅅ´ ˘ `)](https://youtube.com/playlist?list=PLTiDYYbLmlco&si=gKlLQsCavkKdsccZ)
+
 ---
 
 ${\color{#92aba5} \space i'm \space an \space introvert \space with \space a \space poor \space social \space skills,}$
