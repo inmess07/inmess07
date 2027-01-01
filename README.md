@@ -39,7 +39,7 @@ ${\color{#a91284} \space and \space milk \space ouside \space a \space bag \spac
 
 [my pinterest desk](https://pin.it/1z7Zdvb06)
 
-[my playlist on yt lmao (ㅅ´ ˘ `)](https://youtube.com/playlist?list=PLTiDYYbLmlco&si=gKlLQsCavkKdsccZ)
+[my music playlist on yt lmao (ㅅ´ ˘ `)](https://youtube.com/playlist?list=PLTiDYYbLmlco&si=gKlLQsCavkKdsccZ)
 
 ---
 
